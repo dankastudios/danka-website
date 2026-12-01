@@ -1,15 +1,21 @@
 {
-  "updatedAt": "2026-11-30T05:19:53.389Z",
+  "updatedAt": "2026-12-01T13:14:29.026Z",
   "channel": {
     "channelId": "UC57RodGlZednaNDRKs13uMQ",
     "title": "Danka Studios",
     "description": "Danka Studios is an art collective of passionate storytellers, filmmakers, and artists, dedicated to creating innovative and meaningful content in Kannada. We believe in the power of art to evoke empathy and bring impactful stories to life.\n\nProjects : Gowri (Kannada short), Pressure Cooker(Kannada webseries)\nSubscribe & be part of our journey!\n",
     "thumbnail": "/images/thumbnails/channel.jpg",
     "subscriberCount": "17.6K",
-    "videoCount": "105",
+    "videoCount": "106",
     "viewCount": "3.2M"
   },
   "videos": [
+    {
+      "videoId": "xq1bYwgideM",
+      "title": "Unfiltered ಮಾತುಕತೆ | ft.In the mood for marriage | Kannada Podcast | Shrunga | Hitha | EP2 | Danka",
+      "publishedAt": "",
+      "thumbnail": "/images/thumbnails/xq1bYwgideM.jpg"
+    },
     {
       "videoId": "k1NCfEDcQdo",
       "title": "Unfiltered ಮಾತುಕತೆ | ft.In the mood for marriage | Kannada Podcast | Shrunga | Hitha | EP1 | Danka",
@@ -35,14 +41,14 @@
       "videoId": "e6Hc9v2gtsw",
       "title": "AALISADA | Official Video Song | In The Mood For Marriage | Shrunga B V | Hitha Chandrashekar",
       "publishedAt": "",
-      "views": "15K",
+      "views": "16K",
       "thumbnail": "/images/thumbnails/e6Hc9v2gtsw.jpg"
     },
     {
       "videoId": "3-ZUjLdz-R0",
       "title": "PADE PADE | In The Mood For Marriage | Official Kannada Video Song | Shrunga B V | Hitha C",
       "publishedAt": "",
-      "views": "14K",
+      "views": "15K",
       "thumbnail": "/images/thumbnails/3-ZUjLdz-R0.jpg"
     },
     {
@@ -63,7 +69,7 @@
       "videoId": "FhEG2wnwGpo",
       "title": "In The Mood For Marriage | Episode 8 – Finale | Kannada Web Series [Eng Subs]",
       "publishedAt": "",
-      "views": "138K",
+      "views": "139K",
       "thumbnail": "/images/thumbnails/FhEG2wnwGpo.jpg"
     },
     {
@@ -72,13 +78,6 @@
       "publishedAt": "",
       "views": "47K",
       "thumbnail": "/images/thumbnails/WDdbTAUYa10.jpg"
-    },
-    {
-      "videoId": "aIcjgNsFgS4",
-      "title": "In The Mood For Marriage | Episode 7 | Kannada Web Series [Eng subs]",
-      "publishedAt": "",
-      "views": "120K",
-      "thumbnail": "/images/thumbnails/aIcjgNsFgS4.jpg"
     }
   ]
 }
