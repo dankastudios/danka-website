@@ -1,15 +1,22 @@
 {
-  "updatedAt": "2026-12-08T09:07:45.884Z",
+  "updatedAt": "2026-12-09T08:42:58.373Z",
   "channel": {
     "channelId": "UC57RodGlZednaNDRKs13uMQ",
     "title": "Danka Studios",
     "description": "Danka Studios is an art collective of passionate storytellers, filmmakers, and artists, dedicated to creating innovative and meaningful content in Kannada. We believe in the power of art to evoke empathy and bring impactful stories to life.\n\nProjects : Gowri (Kannada short), Pressure Cooker(Kannada webseries)\nSubscribe & be part of our journey!\n",
     "thumbnail": "/images/thumbnails/channel.jpg",
     "subscriberCount": "17.7K",
-    "videoCount": "107",
-    "viewCount": "3.2M"
+    "videoCount": "108",
+    "viewCount": "3M"
   },
   "videos": [
+    {
+      "videoId": "rWRG6FyilJU",
+      "title": "Missing In the Mood for Marriage? 14 minutes of BONUS scenes | Danka Studios",
+      "publishedAt": "",
+      "views": "10K",
+      "thumbnail": "/images/thumbnails/rWRG6FyilJU.jpg"
+    },
     {
       "videoId": "xq1bYwgideM",
       "title": "Unfiltered ಮಾತುಕತೆ | ft.In the mood for marriage | Kannada Podcast | Shrunga | Hitha | EP2 | Danka",
@@ -71,13 +78,6 @@
       "publishedAt": "",
       "views": "141K",
       "thumbnail": "/images/thumbnails/FhEG2wnwGpo.jpg"
-    },
-    {
-      "videoId": "WDdbTAUYa10",
-      "title": "IN THE MOOD FOR MARRIAGE | Finale Trailer | Episode 8 | Kannada Web Series | Releasing on Oct 5th",
-      "publishedAt": "",
-      "views": "47K",
-      "thumbnail": "/images/thumbnails/WDdbTAUYa10.jpg"
     }
   ]
 }
