@@ -1,15 +1,22 @@
 {
-  "updatedAt": "2026-12-14T11:42:12.844Z",
+  "updatedAt": "2026-12-15T17:44:42.323Z",
   "channel": {
     "channelId": "UC57RodGlZednaNDRKs13uMQ",
     "title": "Danka Studios",
     "description": "Danka Studios is an art collective of passionate storytellers, filmmakers, and artists, dedicated to creating innovative and meaningful content in Kannada. We believe in the power of art to evoke empathy and bring impactful stories to life.\n\nProjects : Gowri (Kannada short), Pressure Cooker(Kannada webseries)\nSubscribe & be part of our journey!\n",
     "thumbnail": "/images/thumbnails/channel.jpg",
     "subscriberCount": "0",
-    "videoCount": "109",
+    "videoCount": "110",
     "viewCount": "3M"
   },
   "videos": [
+    {
+      "videoId": "K1na_tMY23k",
+      "title": "25 Minutes of Mrinalini ❤️ | In The Mood For Marriage",
+      "publishedAt": "",
+      "views": "507",
+      "thumbnail": "/images/thumbnails/K1na_tMY23k.jpg"
+    },
     {
       "videoId": "rWRG6FyilJU",
       "title": "Deleted Scenes | In the Mood for Marriage | Hitha Chandrashekar | Shrunga B V | Danka Studios",
@@ -71,13 +78,6 @@
       "publishedAt": "",
       "views": "36K",
       "thumbnail": "/images/thumbnails/tOKwEY10-1I.jpg"
-    },
-    {
-      "videoId": "FhEG2wnwGpo",
-      "title": "In The Mood For Marriage | Episode 8 – Finale | Kannada Web Series [Eng Subs]",
-      "publishedAt": "",
-      "views": "142K",
-      "thumbnail": "/images/thumbnails/FhEG2wnwGpo.jpg"
     }
   ]
 }
