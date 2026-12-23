@@ -1,27 +1,34 @@
 {
-  "updatedAt": "2026-12-22T04:56:33.997Z",
+  "updatedAt": "2026-12-23T04:08:21.486Z",
   "channel": {
     "channelId": "UC57RodGlZednaNDRKs13uMQ",
     "title": "Danka Studios",
     "description": "Danka Studios is an art collective of passionate storytellers, filmmakers, and artists, dedicated to creating innovative and meaningful content in Kannada. We believe in the power of art to evoke empathy and bring impactful stories to life.\n\nProjects : Gowri (Kannada short), Pressure Cooker(Kannada webseries)\nSubscribe & be part of our journey!\n",
     "thumbnail": "/images/thumbnails/channel.jpg",
     "subscriberCount": "0",
-    "videoCount": "110",
+    "videoCount": "111",
     "viewCount": "3.1M"
   },
   "videos": [
     {
+      "videoId": "U3R2kKHzk9M",
+      "title": "Many Shades of Srinivas | Funniest, Awkward & Heartfelt Moments | IMM",
+      "publishedAt": "",
+      "views": "1.3K",
+      "thumbnail": "/images/thumbnails/U3R2kKHzk9M.jpg"
+    },
+    {
       "videoId": "K1na_tMY23k",
       "title": "25 Minutes of Mrinalini ❤️ | In The Mood For Marriage",
       "publishedAt": "",
-      "views": "7.5K",
+      "views": "7.6K",
       "thumbnail": "/images/thumbnails/K1na_tMY23k.jpg"
     },
     {
       "videoId": "rWRG6FyilJU",
       "title": "Deleted Scenes | In the Mood for Marriage | Hitha Chandrashekar | Shrunga B V | Danka Studios",
       "publishedAt": "",
-      "views": "28K",
+      "views": "29K",
       "thumbnail": "/images/thumbnails/rWRG6FyilJU.jpg"
     },
     {
@@ -71,13 +78,6 @@
       "publishedAt": "",
       "views": "3.7K",
       "thumbnail": "/images/thumbnails/fDvK_iQjDUM.jpg"
-    },
-    {
-      "videoId": "tOKwEY10-1I",
-      "title": "ಮಾತುಕತೆ with Srinivas & Mrinalini |  In the Mood for Marriage | Shrunga B V & Hitha Chandrashekar",
-      "publishedAt": "",
-      "views": "37K",
-      "thumbnail": "/images/thumbnails/tOKwEY10-1I.jpg"
     }
   ]
 }
