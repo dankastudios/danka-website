@@ -1,20 +1,27 @@
 {
-  "updatedAt": "2026-12-31T04:28:03.965Z",
+  "updatedAt": "2027-01-01T04:44:37.888Z",
   "channel": {
     "channelId": "UC57RodGlZednaNDRKs13uMQ",
     "title": "Danka Studios",
     "description": "Danka Studios is an art collective of passionate storytellers, filmmakers, and artists, dedicated to creating innovative and meaningful content in Kannada. We believe in the power of art to evoke empathy and bring impactful stories to life.\n\nProjects : Gowri (Kannada short), Pressure Cooker(Kannada webseries)\nSubscribe & be part of our journey!\n",
     "thumbnail": "/images/thumbnails/channel.jpg",
     "subscriberCount": "0",
-    "videoCount": "111",
+    "videoCount": "112",
     "viewCount": "3.1M"
   },
   "videos": [
     {
+      "videoId": "9TucMK8PjQE",
+      "title": "Year End Escalation Teaser | IMM New Year Special | Kannada Comedy Sketch",
+      "publishedAt": "",
+      "views": "704",
+      "thumbnail": "/images/thumbnails/9TucMK8PjQE.jpg"
+    },
+    {
       "videoId": "U3R2kKHzk9M",
       "title": "Many Shades of Srinivas | Funniest, Awkward & Heartfelt Moments | IMM",
       "publishedAt": "",
-      "views": "4K",
+      "views": "4.1K",
       "thumbnail": "/images/thumbnails/U3R2kKHzk9M.jpg"
     },
     {
@@ -71,13 +78,6 @@
       "publishedAt": "",
       "views": "17K",
       "thumbnail": "/images/thumbnails/3-ZUjLdz-R0.jpg"
-    },
-    {
-      "videoId": "fDvK_iQjDUM",
-      "title": "In The Mood For Marriage - Title Theme | Official Video Song | Kannada Web Series",
-      "publishedAt": "",
-      "views": "3.7K",
-      "thumbnail": "/images/thumbnails/fDvK_iQjDUM.jpg"
     }
   ]
 }
